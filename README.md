@@ -1,6 +1,6 @@
 # TUGAS-HAKI-RPL-ARYA
 <h1>A. Identitas Produk Perangkat Lunak</h1>
-1. Nama Aplikasi / Software: Kasireen aja! 
+<p1>. Nama Aplikasi / Software: Kasireen aja! </p1>
 2. Kategori Produk: Sistem Kasir UMKM berbasis web 
 3. Deskripsi Singkat Fungsi Aplikasi:  
 Kasireen Aja! adalah aplikasi kasir berbasis website yang dirancang untuk membantu UMKM dalam 
