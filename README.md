@@ -46,5 +46,5 @@ OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR 
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-<img src = <img width="1080" height="1080" alt="WhatsApp Image 2026-11-19 at 6 28 04 PM" src="https://github.com/user-attachments/assets/c8e52821-730b-4a36-b91a-54b639d68ea3" />
+<img src = <img width="500" height="500" alt="WhatsApp Image 2026-11-19 at 6 28 04 PM" src="https://github.com/user-attachments/assets/c8e52821-730b-4a36-b91a-54b639d68ea3" />
 
