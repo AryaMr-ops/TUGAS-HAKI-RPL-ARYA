@@ -30,7 +30,7 @@
       <li><strong>Logo &amp; Elemen Visual:</strong> Logo ikon berbentuk <em>boba Thai tea</em> berwarna oranye dengan daun hijau, yang di bagian bawahnya terdapat tulisan <strong>"Kasireen Aja!"</strong> sebagai ajakan.</li>
     </ul>
     <p>
-      <img src="IMG-20261201-WA0003.jpg" alt="Logo Kasireen Aja!" width="200">
+      <img width="200" height="auto" alt="KASIREN ENGISOFT ARYA" src="https://github.com/user-attachments/assets/5fb3c7fd-f987-4b20-877f-a309bfc044dc" />
     </p>
     <ul>
       <li><strong>Fungsi Perlindungan:</strong> Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.</li>
