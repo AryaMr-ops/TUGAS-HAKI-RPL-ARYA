@@ -1,50 +1,39 @@
-# TUGAS-HAKI-RPL-ARYA
 <h1>A. Identitas Produk Perangkat Lunak</h1>
-<p1>. Nama Aplikasi / Software: Kasireen aja! </p1>
-2. Kategori Produk: Sistem Kasir UMKM berbasis web 
-3. Deskripsi Singkat Fungsi Aplikasi:  
-Kasireen Aja! adalah aplikasi kasir berbasis website yang dirancang untuk membantu UMKM dalam 
-mengelola transaksi penjualan. Aplikasi ini menyediakan fitur login, dashboard, pengelolaan produk, 
-transaksi kasir, dan laporan penjualan. Data disimpan secara online menggunakan cloud Supabase.  
-B. Analisis Perlindungan HAKI Produk  
-1. Hak Cipta (Copyright):  
-○ Objek Yang Dilindungi:  
-■ Kode Sumber (Source Code) HTML, CSS dan untuk antarmuka pengguna (frontend) 
-dan JavaScript (backend).  
-■ Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file layout, 
-skema warna, dan ikon kustom).  
-○ Pernyataan Hak Cipta: Hak Cipta © 2026 oleh EngiSoft. Seluruh hak dilindungi undang
-undang.  
-2. Merek (Trademark):  
-○ Nama Brand: Kasireen aja! 
-○ Logo & Elemen Visual:Logo menampilkan sebuah icon gelas yang berisis thai tea dan ada 
-boba di dalamnya. Dan dibawahnya ada tulisan “kasireen aja” 
-○ Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi  serupa dengan nama 
-atau logo yang membingungkan konsumen.  
-C. Pemilihan Lisensi Distribusi  
-1. Jenis Lisensi Yang Dipilih: MIT License  
-2. Alasan Pemilihan Lisensi:  
-Saya memilih MIT License karena ingin aplikasi Kasireen aja! dapat dimanfaatkan secara luas oleh 
-komunitas developer lain untuk dipelajari dan dikembangkan lebih lanjut. Lisensi ini fleksibel 
-namun tetap melindungi nama saya sebagai pembuat asli melalui kewajiban pencantuman 
-atribusi.  
-3. Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):  
-MIT License  
-Copyright (c) 2026 EngiSoft 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this 
-software and associated documentation files (the "Software"), to deal  
-in the Software without restriction, including without limitation the rights to use, 
-copy, modify, merge, publish, distribute, sublicense, and/or sell  
-copies of the Software, and to permit persons to whom the Software is furnished to do 
-so, subject to the following conditions:  
-The above copyright notice and this permission notice shall be included in all copies or 
-substantial portions of the Software.  
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR  
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,  
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS 
-OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER  
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR 
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+<ol>
+  <li><strong>Nama Aplikasi / Software:</strong> Kasireen (Kasireen Mobile)</li>
+  <li><strong>Kategori Produk:</strong> Aplikasi Kasir &amp; Sistem Nomor Antrean UMKM Berbasis Android</li>
+  <li><strong>Deskripsi Singkat Fungsi Aplikasi:</strong> Kasireen adalah aplikasi kasir digital seluler yang dirancang untuk membantu pedagang UMKM dalam mencatat transaksi penjualan secara <em>real-time</em> serta membagikan nomor antrean kepada pelanggan.</li>
+</ol>
 
-<img width="500" height="500" alt="WhatsApp Image 2026-11-19 at 6 28 04 PM" src="https://github.com/user-attachments/assets/c8e52821-730b-4a36-b91a-54b639d68ea3" />
+<hr>
 
+<h1>B. Analisis Perlindungan HAKI Produk</h1>
+<ol>
+  <li>
+    <strong>Hak Cipta (<em>Copyright</em>)</strong>
+    <ul>
+      <li>
+        <strong>Objek yang Dilindungi:</strong>
+        <ul>
+          <li><em>Source Code</em> HTML/JavaScript untuk antarmuka pengguna (<em>frontend</em>) dan REST API Node.js (<em>backend</em>).</li>
+          <li>Desain Antarmuka (<em>UI/UX Design</em>) yang dibuat menggunakan Figma (<em>file layout</em>, skema warna, dan ikon kustom).</li>
+          <li>Dokumen Petunjuk Penggunaan (<em>User Manual</em>) berbentuk PDF untuk kasir.</li>
+        </ul>
+      </li>
+      <li><strong>Pernyataan Hak Cipta:</strong> Hak Cipta © 2026 oleh EngiSoft. Seluruh hak dilindungi undang-undang.</li>
+    </ul>
+  </li>
+  <li>
+    <strong>Merek (<em>Trademark</em>)</strong>
+    <ul>
+      <li><strong>Nama Brand:</strong> Kasireen</li>
+      <li><strong>Logo &amp; Elemen Visual:</strong> Logo ikon berbentuk <em>boba Thai tea</em> berwarna oranye dengan daun hijau, yang di bagian bawahnya terdapat tulisan <strong>"Kasireen Aja!"</strong> sebagai ajakan.</li>
+    </ul>
+    <p>
+      <img src="IMG-20261201-WA0003.jpg" alt="Logo Kasireen Aja!" width="200">
+    </p>
+    <ul>
+      <li><strong>Fungsi Perlindungan:</strong> Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.</li>
+    </ul>
+  </li>
+</ol>
